@@ -4,7 +4,7 @@
 Hello World👋! I'm yofriendfromschool1 If you want to find anything interesting or cool go to my stars! Or my 
 
 
-![Gitlab](https://gitlab.com/yofriendfromschool1) stars.
+[Gitlab](https://gitlab.com/yofriendfromschool1) stars.
 
 
 

@@ -10,10 +10,6 @@ Hello World👋! I'm yofriendfromschool1 If you want to find anything interestin
 
 ![](https://komarev.com/ghpvc/?username=yofriendfromschool1)
 
- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yofriendfromschool1&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yofriendfromschool1&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div> 
 
 I’m a **Computer Science student**, I’ve developed strong problem-solving skills and acquired a solid foundation in software development principles. I love exploring **web design, web development, AI, automation, Reverse-engineering, networking, pen-testing, osint, rf, etc.** .I am always open to **learning new technologies** and collaborating on exciting projects. I've installed Arch Linux, Gentoo.
 If you would like to tip or donate since everything I do is free and I make zero profit. Doing it just for fun!
